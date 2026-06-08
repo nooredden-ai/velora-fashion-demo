@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>المتجر الإلكتروني</title>
-  <meta name="description" content="تسوق أونلاين بأفضل الأسعار" />
+  <title>VELORA Fashion | أزياء فاخرة لكل لحظة</title>
+  <meta name="description" content="اكتشفي تشكيلة الأزياء الراقية والعبايات والفساتين الفاخرة لدى VELORA Fashion." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
@@ -19,10 +19,10 @@
 <header class="header">
   <div class="header-inner">
     <div class="logo" style="display:flex;align-items:center;gap:6px">
-      <i data-lucide="gem" style="width:24px;height:24px;color:var(--primary)"></i>
+      <i data-lucide="shopping-bag" style="width:24px;height:24px;color:var(--primary)"></i>
       <div>
-        <span id="store-name">متجرك</span>
-        <span>متجر التجميل والعناية</span>
+        <span id="store-name">VELORA Fashion</span>
+        <span class="subtitle">أزياء فاخرة لكل مناسبة</span>
       </div>
     </div>
     <div class="header-actions">
@@ -50,8 +50,8 @@
     <div class="cart-empty">
       <i data-lucide="shopping-bag" class="cart-empty-icon"></i>
       <h3>سلتك فارغة</h3>
-      <p>اكتشفي تشكيلتنا الفاخرة وابدئي التسوق</p>
-      <button class="cart-empty-cta" onclick="closeCart()">تسوقي الآن</button>
+      <p>اكتشف قائمتنا وابدأ طلبك الآن</p>
+      <button class="cart-empty-cta" onclick="closeCart()">اطلب الآن</button>
     </div>
   </div>
   <div class="cart-footer">
@@ -64,7 +64,7 @@
         <i data-lucide="check-circle" style="width:18px;height:18px"></i> متابعة الدفع
       </button>
       <button class="cart-continue-btn" onclick="closeCart()">
-        <i data-lucide="arrow-left" style="width:16px;height:16px;margin-left:4px"></i> متابعة التسوق
+        <i data-lucide="arrow-left" style="width:16px;height:16px;margin-left:4px"></i> العودة للقائمة
       </button>
     </div>
   </div>
@@ -83,12 +83,12 @@
     </div>
     <div class="hero-banner" id="hero-banner" aria-hidden="true"></div>
     <div class="hero-content">
-      <div class="hero-badge" style="display:inline-flex;align-items:center;gap:6px"><i data-lucide="sparkles" style="width:14px;height:14px"></i> وصل جديد هذا الأسبوع</div>
-      <h1>جمالك يستحق<br/><em>الأفضل دائماً</em></h1>
-      <p>اكتشفي تشكيلتنا الفاخرة من مستحضرات العناية<br/>بالبشرة والمكياج والعطور الراقية</p>
+      <div class="hero-badge" style="display:inline-flex;align-items:center;gap:6px"><i data-lucide="shopping-bag" style="width:14px;height:14px"></i> تصاميم فاخرة بأناقة متجددة</div>
+      <h1>تألقي بإطلالاتك<br/><em>مع تصاميم VELORA الراقية</em></h1>
+      <p>فساتين، عبايات، حقائب وأحذية بتفاصيل فاخرة لكل مناسبة</p>
       <a href="#products" class="hero-cta" style="cursor:pointer;display:inline-flex;align-items:center;gap:6px"
          onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'});return false;">
-        تسوقي الآن <i data-lucide="shopping-bag" style="width:18px;height:18px"></i>
+        اطلب الآن <i data-lucide="shopping-bag" style="width:18px;height:18px"></i>
       </a>
     </div>
   </section>
@@ -110,7 +110,7 @@
         <h2 id="promo-modal-title">عرض خاص</h2>
         <p id="promo-modal-message">تفاصيل العرض ستظهر هنا. خصم لفترة محدودة!</p>
         <div class="promo-modal-value" id="promo-modal-value"></div>
-        <div style="margin-top:18px"><button class="promo-cta" id="promo-modal-cta">تسوق الآن</button></div>
+        <div style="margin-top:18px"><button class="promo-cta" id="promo-modal-cta">اطلب الآن</button></div>
       </div>
     </div>
   </div>
@@ -126,8 +126,8 @@
 
   <!-- CATEGORIES -->
   <section class="section" style="padding-bottom:16px">
-    <h2 class="section-title"><i data-lucide="folder-heart" style="width:24px;height:24px;color:var(--primary);vertical-align:middle;margin-left:8px"></i>تسوق حسب الفئة</h2>
-    <p class="section-subtitle">اختر الفئة التي تناسبك</p>
+    <h2 class="section-title"><i data-lucide="shopping-bag" style="width:24px;height:24px;color:var(--primary);vertical-align:middle;margin-left:8px"></i>تسوقي حسب الفئة</h2>
+    <p class="section-subtitle">اختاري فئة الأزياء التي تناسب ذوقك</p>
     <div class="categories-scroll" id="categories-container"></div>
   </section>
 
@@ -141,7 +141,7 @@
   <!-- PRODUCTS -->
   <section class="section" id="products">
     <h2 class="section-title"><i data-lucide="sparkles" style="width:24px;height:24px;color:var(--primary);vertical-align:middle;margin-left:8px"></i>منتجاتنا المميزة</h2>
-    <p class="section-subtitle">اختاري من أفضل ماركات التجميل العالمية والمحلية</p>
+    <p class="section-subtitle">اختر من تشكيلتنا الراقية واحصلي على إطلالة أنيقة</p>
     <div class="products-grid" id="products-container"></div>
   </section>
 
@@ -150,8 +150,8 @@
     <div class="footer-inner">
       <div class="footer-grid">
         <div class="footer-col">
-          <h4 data-footer-name style="display:flex;align-items:center;gap:6px"><i data-lucide="gem" style="width:18px;height:18px"></i> متجرك</h4>
-          <p data-footer-desc>وجهتك الأولى لمستحضرات التجميل والعناية الفاخرة في المملكة العربية السعودية</p>
+          <h4 data-footer-name style="display:flex;align-items:center;gap:6px"><i data-lucide="shopping-bag" style="width:18px;height:18px"></i> VELORA Fashion</h4>
+          <p data-footer-desc>بوتيك الأزياء الراقية الذي يقدم إطلالات فاخرة بلمسات أنثوية أنيقة.</p>
         </div>
         <div class="footer-col">
           <h4>روابط سريعة</h4>
@@ -161,14 +161,14 @@
           <a href="javascript:void(0)" onclick="openQuickLinkModal('terms');return false;">الشروط والأحكام</a>
         </div>
         <div class="footer-col">
-          <h4>تواصلي معنا</h4>
+          <h4>تواصل معنا</h4>
           <p data-footer-phone style="display:flex;align-items:center;gap:6px"><i data-lucide="phone" style="width:16px;height:16px"></i> 920-000-0000</p>
           <p data-footer-email style="display:flex;align-items:center;gap:6px"><i data-lucide="mail" style="width:16px;height:16px"></i> hello@store.com</p>
           <p data-footer-address style="display:flex;align-items:center;gap:6px"><i data-lucide="map-pin" style="width:16px;height:16px"></i> الرياض، المملكة العربية السعودية</p>
         </div>
       </div>
       <div class="footer-bottom">
-        <p data-footer-copy>© 2026 متجرك · جميع الحقوق محفوظة <i data-lucide="heart" style="width:14px;height:14px;display:inline-block;vertical-align:middle;color:var(--secondary);fill:var(--secondary)"></i></p>
+        <p data-footer-copy>© 2026 VELORA Fashion · جميع الحقوق محفوظة <i data-lucide="heart" style="width:14px;height:14px;display:inline-block;vertical-align:middle;color:var(--secondary);fill:var(--secondary)"></i></p>
       </div>
     </div>
   </footer>

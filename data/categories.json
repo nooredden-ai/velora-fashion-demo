@@ -1,43 +1,42 @@
 [
   {
-    "id": "all",
-    "name": "الكل",
-    "emoji": "🛍️"
+    "id": "dresses",
+    "name": "فساتين",
+    "image": "/images/categories/dress_evening.png"
   },
   {
-    "id": "face",
-    "name": "العناية بالوجه",
-    "emoji": "",
-    "image": "/images/categories/1779565055273-H7f2d.jpg"
+    "id": "abayas",
+    "name": "عبايات",
+    "image": "/images/categories/abaya_classic.png"
   },
   {
-    "id": "perfume",
-    "name": "العطور",
-    "emoji": "",
-    "image": "/images/categories/1779561221002-JX2Zx.jpg"
+    "id": "shirts",
+    "name": "قمصان",
+    "image": "/images/categories/shirt_linen.png"
   },
   {
-    "id": "makeup",
-    "name": "المكياج",
-    "emoji": "",
-    "image": "/images/categories/1779561321725-X0Gma.jpg"
+    "id": "pants",
+    "name": "بنطلونات",
+    "image": "/images/categories/pants_trouser.png"
   },
   {
-    "id": "hair",
-    "name": "العناية بالشعر",
-    "emoji": "",
-    "image": "/images/categories/1779561542459-Xe43T.jpg"
+    "id": "bags",
+    "name": "حقائب",
+    "image": "/images/categories/handbag_luxury.png"
   },
   {
-    "id": "body",
-    "name": "العناية بالجسم",
-    "emoji": "",
-    "image": "/images/categories/1779561533610-HP0Fu.jpg"
+    "id": "shoes",
+    "name": "أحذية",
+    "image": "/images/categories/shoes_heels.png"
   },
   {
     "id": "accessories",
-    "name": "الإكسسوارات",
-    "emoji": "",
-    "image": "/images/categories/1779561603500-l4ujG.jpg"
+    "name": "إكسسوارات",
+    "image": "/images/categories/handbag_luxury.png"
+  },
+  {
+    "id": "offers",
+    "name": "عروض",
+    "image": "/images/categories/dress_evening.png"
   }
 ]

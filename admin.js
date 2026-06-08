@@ -349,7 +349,7 @@ async function renderProductsTable() {
     if (window.lucide) lucide.createIcons();
     return;
   }
-  const canEdit = Auth.can('manage_products');
+  const canEdit = Auth.can('edit_products') && Auth.can('delete_products');
   const storeSettings = await API.getStoreSettings();
   const sym = storeSettings.currencySymbol || storeSettings.currency || 'USD';
   

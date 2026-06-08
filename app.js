@@ -303,7 +303,7 @@ function applyStoreSettings(s) {
     const logoEmoji = (!logoImagePath && s.logo && s.logo.length <= 4) ? s.logo : '';
     const hasLogoImage = logoImagePath && (logoImagePath.startsWith('/') || logoImagePath.startsWith('http') || logoImagePath.includes('.'));
 
-    logo.innerHTML = `${hasLogoImage ? `<img src="${logoImagePath}" alt="${storeName}" class="store-logo-img" />` : logoEmoji ? `<span class="store-logo-emoji">${logoEmoji}</span>` : '<i data-lucide="gem" style="width:24px;height:24px;color:var(--primary)"></i>'}` +
+    logo.innerHTML = `${hasLogoImage ? `<img src="${logoImagePath}" alt="${storeName}" class="store-logo-img" />` : logoEmoji ? `<span class="store-logo-emoji">${logoEmoji}</span>` : '<i data-lucide="utensils" style="width:24px;height:24px;color:var(--primary)"></i>'}` +
       `<div><span id="store-name">${storeName}</span><span>${subtitleText}</span></div>`;
     if (window.lucide) lucide.createIcons();
   }
@@ -412,7 +412,7 @@ function renderCategories() {
     <div class="cat-card ${currentCategory === 'all' ? 'active' : ''}" onclick="selectCategory('all')">
       <div class="cat-icon cat-icon-all">
         <div class="cat-icon-placeholder">
-          <i data-lucide="shopping-bag" style="width:24px;height:24px"></i>
+          <i data-lucide="utensils" style="width:24px;height:24px"></i>
         </div>
       </div>
       <div class="cat-name">الكل</div>
@@ -596,7 +596,7 @@ function renderCart() {
   if (cart.length === 0) {
     container.innerHTML = `
       <div class="cart-empty">
-        <i data-lucide="shopping-bag" class="cart-empty-icon"></i>
+        <i data-lucide="utensils" class="cart-empty-icon"></i>
         <h3>سلتك فارغة</h3>
         <p>اكتشفي تشكيلتنا الفاخرة وابدئي التسوق</p>
         <button class="cart-empty-cta" onclick="closeCart()">تسوقي الآن</button>
